@@ -1,4 +1,3 @@
-## Hi there 👋
 # 👋 Hi, I'm Sarvesh Kumar
 
 ### Senior .NET Full Stack Engineer | 10+ Years of Experience | AWS Cloud & DevOps
